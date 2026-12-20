@@ -1,2 +1,0 @@
-hi iam Ganesh 
-learning the how to build the website by using the next.js+react
